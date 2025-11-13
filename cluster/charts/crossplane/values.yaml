@@ -213,3 +213,6 @@ extraVolumeMountsCrossplane: {}
 
 # -- To add arbitrary Kubernetes Objects during a Helm Install
 extraObjects: []
+
+# -- when set to true, adds "helm.sh/resource-policy: keep" annotation to secret resources, to prevent them from getting deleted on helm chart uninstall
+keepSecrets: false
